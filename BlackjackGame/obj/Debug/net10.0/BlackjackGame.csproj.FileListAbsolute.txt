@@ -1,0 +1,14 @@
+C:\Users\sergio\source\repos\BlackjackGame\BlackjackGame\bin\Debug\net10.0\BlackjackGame.exe
+C:\Users\sergio\source\repos\BlackjackGame\BlackjackGame\bin\Debug\net10.0\BlackjackGame.deps.json
+C:\Users\sergio\source\repos\BlackjackGame\BlackjackGame\bin\Debug\net10.0\BlackjackGame.runtimeconfig.json
+C:\Users\sergio\source\repos\BlackjackGame\BlackjackGame\bin\Debug\net10.0\BlackjackGame.dll
+C:\Users\sergio\source\repos\BlackjackGame\BlackjackGame\bin\Debug\net10.0\BlackjackGame.pdb
+C:\Users\sergio\source\repos\BlackjackGame\BlackjackGame\obj\Debug\net10.0\BlackjackGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sergio\source\repos\BlackjackGame\BlackjackGame\obj\Debug\net10.0\BlackjackGame.AssemblyInfoInputs.cache
+C:\Users\sergio\source\repos\BlackjackGame\BlackjackGame\obj\Debug\net10.0\BlackjackGame.AssemblyInfo.cs
+C:\Users\sergio\source\repos\BlackjackGame\BlackjackGame\obj\Debug\net10.0\BlackjackGame.csproj.CoreCompileInputs.cache
+C:\Users\sergio\source\repos\BlackjackGame\BlackjackGame\obj\Debug\net10.0\BlackjackGame.dll
+C:\Users\sergio\source\repos\BlackjackGame\BlackjackGame\obj\Debug\net10.0\refint\BlackjackGame.dll
+C:\Users\sergio\source\repos\BlackjackGame\BlackjackGame\obj\Debug\net10.0\BlackjackGame.pdb
+C:\Users\sergio\source\repos\BlackjackGame\BlackjackGame\obj\Debug\net10.0\BlackjackGame.genruntimeconfig.cache
+C:\Users\sergio\source\repos\BlackjackGame\BlackjackGame\obj\Debug\net10.0\ref\BlackjackGame.dll
